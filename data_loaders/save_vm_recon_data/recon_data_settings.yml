@@ -1,0 +1,22 @@
+# general data
+  # user info
+_user: 'humerben'
+_experiment: "pi3b"
+_project_name: 'high_time_res_recon_crashes'
+  # misc general info
+_recon_folder: "/home/jupyter-humerben/local_recon/bson_data"
+
+
+# profile data
+_asset_name_profile: 'reconstruction_profile'
+_field_names_re_profile: r"(Bpol|IntPsiVolume|Itor|lam|n|pres|q|Rmax|Rmin|Volume|XSectionArea|Javg)"
+_statistic_names_re_profile: r"(mean|median|median_m1sig|median_p1sig|sigma)"
+
+
+# recon data
+_asset_name_recon: 'reconstruction'
+_field_names_re_recon: r"(a_lfs|area_lfs|area_xsec|Aspect|beta_pol1|beta_pol1_setpoint|Bpol_lcfs|CurrentRatio|elong_lfs|Fwall|helicity|Ipl|Ipol|Ishaft|Jaxis|li1|NevinsA|NevinsC|NevinsN|NevinsY|ParticleInventory|phiDiffCT|phiDiffFC|phiTotCT|phiTotFC|phiVacCT|phiVacFC|pol_energy_leak|poloidal_power_per_shaft_decay|R_0|raxis|rxpt|Te_from_beta|ThomsonR600_Psibar|ThomsonR747_Psibar|ThomsonR899_Psibar|cattoroidal_power_per_shaft_decay|WBPolInCT|WBPolInFC|WBPolNoDCInCT|WBPolNoDCInFC|WBTorDiffInCT|WBTorDiffInFC|WBTorInCT|WBTorInFC|WBTorPlInCT|WBTorPlInFC|WBTorVacInCT|WBTorVacInFC|WBTorXInCT|WBTorXInFC|WBTotInCT|WBTotInFC|WBTotNoDCInCT|WBTotNoDCInFC|zaxis|zxpt)"
+_statistic_names_re_recon: r"(mean|median|median_m1sig|median_p1sig|samples|sigma|zscores)"
+
+
+
